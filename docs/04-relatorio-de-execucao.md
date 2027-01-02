@@ -1,7 +1,7 @@
 # Relatório de Execução — Ciclo 01
 
 > Arquivo **gerado automaticamente** por `scripts/generate-reports.ts`. Não editar à mão.
-> Última geração: 2027-01-01
+> Última geração: 2027-01-02
 
 | Campo | Valor |
 |---|---|
